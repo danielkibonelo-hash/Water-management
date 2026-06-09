@@ -1,0 +1,217 @@
+{
+    "users": {
+        "user1": {
+            "password": "$2y$10$wbFBRxniYBoYIRJy2Yg\/TuxJdtAqiWVelMTx1s9Q6186eOZ\/C7asu",
+            "name": "John Doe",
+            "account_no": "001",
+            "email": "john@example.com",
+            "contact": "Not provided",
+            "address": "Not provided",
+            "residence": "Not provided",
+            "meter_code": "N\/A",
+            "pipe_number": "N\/A",
+            "billing_history": [
+                {
+                    "month": "2024-04",
+                    "reading_date": "2024-04-05",
+                    "amount": 28000,
+                    "status": "paid"
+                },
+                {
+                    "month": "2024-05",
+                    "reading_date": "2024-05-05",
+                    "amount": 32000,
+                    "status": "pending"
+                }
+            ]
+        },
+        "user2": {
+            "password": "$2y$10$x3BiypX3Xku8ML8a8xNhpOzuIr0mCNHkFTNkemkvMamvc3x.dgVRm",
+            "name": "Jane Smith",
+            "account_no": "002",
+            "email": "jane@example.com",
+            "contact": "Not provided",
+            "address": "Not provided",
+            "residence": "Not provided",
+            "meter_code": "N\/A",
+            "pipe_number": "N\/A",
+            "billing_history": [
+                {
+                    "month": "2024-04",
+                    "reading_date": "2024-04-05",
+                    "amount": 28000,
+                    "status": "paid"
+                },
+                {
+                    "month": "2024-05",
+                    "reading_date": "2024-05-05",
+                    "amount": 32000,
+                    "status": "pending"
+                }
+            ]
+        },
+        "kibona": {
+            "password": "$2y$10$e6MvBITtea5XDvuvvxa.J.X8rxxf.yN7huFCzgBfXTGk.gJPRRFZ6",
+            "full_name": "daniel kibona",
+            "house_number": "190 B-26",
+            "location": "mwanza",
+            "account_no": "E357E0",
+            "registration_date": "2026-06-03",
+            "bills": [
+                {
+                    "month": "January",
+                    "year": 2024,
+                    "amount": 5000,
+                    "status": "paid",
+                    "date_paid": "2026-06-03"
+                },
+                {
+                    "month": "February",
+                    "year": 2024,
+                    "amount": 5500,
+                    "status": "paid",
+                    "date_paid": "2026-06-03"
+                },
+                {
+                    "month": "March",
+                    "year": 2024,
+                    "amount": 6000,
+                    "status": "pending",
+                    "date_paid": null
+                },
+                {
+                    "month": "April",
+                    "year": 2024,
+                    "amount": 5800,
+                    "status": "pending",
+                    "date_paid": null
+                }
+            ],
+            "contact": "0683467578",
+            "address": "p.o.box 123",
+            "residence": "changarawe",
+            "meter_code": "500",
+            "pipe_number": "900",
+            "billing_history": [
+                {
+                    "month": "2024-04",
+                    "reading_date": "2024-04-05",
+                    "amount": 28000,
+                    "status": "paid"
+                },
+                {
+                    "month": "2024-05",
+                    "reading_date": "2024-05-05",
+                    "amount": 32000,
+                    "status": "pending"
+                }
+            ],
+            "name": "daniel kibona"
+        },
+        "domi": {
+            "password": "$2y$10$ZS4r2h.e3o4Rd9VonwdeJOr3RxdCeHVov4bWEHxJyVtr9iEF5uZgC",
+            "name": "dominiki simkoko",
+            "email": "dominiki@gmail.com",
+            "account_no": "WM-004",
+            "contact": "0753267635",
+            "address": "street 104",
+            "residence": "changarawe",
+            "meter_code": "5400",
+            "pipe_number": "980",
+            "billing_history": [
+                {
+                    "month": "2024-04",
+                    "reading_date": "2024-04-05",
+                    "amount": 28000,
+                    "status": "paid"
+                },
+                {
+                    "month": "2024-05",
+                    "reading_date": "2024-05-05",
+                    "amount": 32000,
+                    "status": "pending"
+                }
+            ]
+        }
+    },
+    "bills": {
+        "user1": [
+            {
+                "month": "January",
+                "year": 2024,
+                "amount": 5000,
+                "status": "paid",
+                "date_paid": "2024-01-15"
+            },
+            {
+                "month": "February",
+                "year": 2024,
+                "amount": 4500,
+                "status": "paid",
+                "date_paid": "2024-02-10"
+            },
+            {
+                "month": "March",
+                "year": 2024,
+                "amount": 5500,
+                "status": "pending",
+                "date_paid": null
+            },
+            {
+                "month": "April",
+                "year": 2024,
+                "amount": 6000,
+                "status": "pending",
+                "date_paid": null
+            }
+        ],
+        "user2": [
+            {
+                "month": "January",
+                "year": 2024,
+                "amount": 3500,
+                "status": "paid",
+                "date_paid": "2024-01-20"
+            },
+            {
+                "month": "February",
+                "year": 2024,
+                "amount": 3800,
+                "status": "paid",
+                "date_paid": "2024-02-18"
+            },
+            {
+                "month": "March",
+                "year": 2024,
+                "amount": 4000,
+                "status": "pending",
+                "date_paid": null
+            },
+            {
+                "month": "April",
+                "year": 2024,
+                "amount": 4200,
+                "status": "pending",
+                "date_paid": null
+            }
+        ]
+    },
+    "clients": {
+        "2345": {
+            "code": "2345",
+            "name": "daniel thomas",
+            "contact": "0745678793",
+            "meter_code": "345",
+            "first_reading": 500,
+            "date_created": "2026-06-03",
+            "status": "Active",
+            "billing_history": []
+        }
+    },
+    "settings": {
+        "company_name": "Water Billing Dashboard",
+        "currency": "TZS",
+        "report_period": "Monthly",
+        "reminders": "Enabled"
+    }
+}

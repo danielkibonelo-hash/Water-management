@@ -1,0 +1,13 @@
+# Ignore data files
+water_data.json
+*.json
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+*.swp
